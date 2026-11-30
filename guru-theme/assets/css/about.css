@@ -249,7 +249,7 @@
     font-size: clamp(18px, 1.6vw, 24px);
     line-height: 1.5;
     color: var(--ink-2);
-    max-width: 600px;
+    max-width: 1040px; /* v1.4.7: wide like the Investor intro (client, 11-30); was 600px */
     font-weight: 500;
   }
   .abt-hero-lead em { font-style: normal; color: var(--blue); font-weight: 600; }

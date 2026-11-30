@@ -8,6 +8,12 @@
 
 ---
 
+## 1.4.7 — 2026-11-30
+
+客戶 11-30 的兩項修改：
+- **首頁 H1**：預設文字改成「Your Trusted Digital Growth Partner.」，下方說明改成兩行（Digital strategy & marketing…／Driving growth across…）。標題字變小（桌機約 22px、手機約 20px，依正式站 70% 的標題比例），說明的底部和右邊按鈕對齊。說明欄位裡的換行現在會保留。
+- **About 頁**：開頭說明文字最寬從 600px 放寬到 1040px，跟 Investor 頁一樣，桌機變兩行。
+
 ## 1.4.6 — 2026-11-26
 
 客戶的 SEO 常見問答（Word「SEO for website」，8 個服務共 89 題），照客戶要求只給搜尋引擎、不顯示在網頁上。

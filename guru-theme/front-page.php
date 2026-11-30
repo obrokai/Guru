@@ -94,7 +94,8 @@ $guru_work_url      = get_post_type_archive_link( 'work' );
 					<h1 class="gh-title" id="home-title"><?php echo esc_html( $guru_hero_title ); ?></h1>
 				<?php endif; ?>
 				<?php if ( $guru_hero_intro ) : ?>
-					<p class="gh-intro"><?php echo esc_html( $guru_hero_intro ); ?></p>
+					<?php // v1.4.7: line breaks typed in the Customizer are kept. ?>
+					<p class="gh-intro"><?php echo nl2br( esc_html( $guru_hero_intro ) ); ?></p>
 				<?php endif; ?>
 				<div class="gh-btns">
 					<a href="#contact" class="gh-btn-solid">

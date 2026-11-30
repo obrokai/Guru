@@ -3,7 +3,7 @@ Theme Name:  Guru
 Theme URI:   https://www.guruonline.com.hk
 Author:      Guru
 Description: Custom theme for Guru — Hong Kong digital marketing agency. Editable work showcase, blog and page copy via the WordPress admin.
-Version:     1.4.6
+Version:     1.4.7
 Released:    2026-11-25
 Requires at least: 6.0
 Requires PHP: 7.4
@@ -1816,7 +1816,8 @@ Text Domain: guru
   .gh-copy .gh-btns { grid-column: 1 / -1; flex-wrap: wrap; margin-top: 6px; }
   .gh-title {
     margin: 0;
-    font-size: clamp(36px, 3vw, 44px);
+    /* v1.4.7: smaller, close to the intro and level with the buttons (client, 11-30) */
+    font-size: clamp(26px, 2.2vw, 32px);
     font-weight: 700;
     line-height: 1.08;
     letter-spacing: -0.025em;
@@ -2014,7 +2015,7 @@ Text Domain: guru
   }
   @media (max-width: 767px) {
     .gh { max-height: none; height: auto; }
-    .gh-title { font-size: clamp(30px, 8.4vw, 36px); line-height: 1.1; }
+    .gh-title { font-size: clamp(26px, 7.2vw, 30px); line-height: 1.1; }
     .gh-intro { font-size: 15px; }
     .gh-copy { row-gap: 14px; }
     .gh-copy .gh-btns { width: 100%; }

@@ -50,8 +50,8 @@ function guru_default( $id ) {
 			'guru_contact_cta_heading' => "Let's Build Something Great Together.",
 			'guru_contact_cta_button'  => 'Get In Touch',
 			// Homepage hero (v1.3.0). Draft copy from the client's spec of 2026-11-17 — GURU to confirm.
-			'guru_hero_title'        => 'Digital Marketing for Hong Kong, China & Global Growth',
-			'guru_hero_intro'        => 'Strategy, creative, media and technology that help brands enter markets and build demand.',
+			'guru_hero_title'        => 'Your Trusted Digital Growth Partner.',
+			'guru_hero_intro'        => "Digital strategy & marketing, creative campaigns and AI-powered solutions.\nDriving growth across Hong Kong, Mainland China, Asia and Global markets.",
 			'guru_hero_cta_contact'  => 'Discuss Your Growth Challenge',
 			'guru_hero_cta_work'     => 'Our Work',
 			'guru_hero_cta_solutions' => 'Our Solutions',
