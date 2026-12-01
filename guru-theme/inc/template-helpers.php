@@ -190,8 +190,10 @@ function guru_get_work_data( $post_id = null ) {
 		'video'   => $video,
 		'image'   => get_the_post_thumbnail_url( $post_id, 'large' ),
 		// Pictures for the slider (v1.2.15). Items with a film show it as the first
-		// slide, followed by these pictures (v1.3.1, client request 11-18).
-		'gallery' => guru_work_gallery( $post_id ),
+		// slide, followed by these pictures (v1.3.1, client request 11-18). The cover
+		// picture is left out when there is a film: it is only the card's thumbnail
+		// (v1.4.8, client request 12-01).
+		'gallery' => guru_work_gallery( $post_id, '' === $video ),
 		'cats'    => implode( ' ', array_unique( $slugs ) ),
 		'tags'    => $tags ? $tags : $names,
 	);
@@ -204,10 +206,11 @@ function guru_get_work_data( $post_id = null ) {
  * text (Add Media, Image or Gallery blocks), in the order they appear. The
  * same picture is listed only once.
  *
- * @param int $post_id Post ID.
+ * @param int  $post_id    Post ID.
+ * @param bool $with_cover Whether to include the featured image (false for items with a film).
  * @return array[] Each: src, alt, w, h.
  */
-function guru_work_gallery( $post_id ) {
+function guru_work_gallery( $post_id, $with_cover = true ) {
 	$items = array();
 	$seen  = array();
 
@@ -238,7 +241,7 @@ function guru_work_gallery( $post_id ) {
 	};
 
 	$thumb = (int) get_post_thumbnail_id( $post_id );
-	if ( $thumb ) {
+	if ( $thumb && $with_cover ) {
 		$add( $thumb );
 	}
 
